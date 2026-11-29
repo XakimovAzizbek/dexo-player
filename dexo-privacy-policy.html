@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEXO PLAYER - Maxfiylik Siyosati</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --bg-dark: #09040d;
+            --card-bg: #150921;
+            --neon-purple: #9d00ff;
+            --neon-pink: #ff00cc;
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            background-image: radial-gradient(circle at 50% 0%, #2a0845 0%, var(--bg-dark) 70%);
+            color: var(--text-main);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 
+                        0 0 20px rgba(157, 0, 255, 0.2);
+            border: 1px solid rgba(157, 0, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Orqa fondagi neon effekt */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            left: -50px;
+            width: 150px;
+            height: 150px;
+            background: var(--neon-pink);
+            filter: blur(80px);
+            opacity: 0.3;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, var(--neon-pink), var(--neon-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            font-size: 18px;
+            color: var(--neon-pink);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: '🎵';
+            margin-right: 10px;
+            font-size: 16px;
+        }
+
+        p, li {
+            font-size: 15px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li::before {
+            content: '•';
+            color: var(--neon-purple);
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: 5px;
+        }
+
+        strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .contact-box {
+            background: rgba(157, 0, 255, 0.1);
+            border-left: 4px solid var(--neon-purple);
+            padding: 15px 20px;
+            border-radius: 0 10px 10px 0;
+            margin-top: 20px;
+        }
+
+        a {
+            color: var(--neon-pink);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: #fff;
+            text-shadow: 0 0 8px var(--neon-pink);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 12px;
+            color: #4a5568;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+            }
+            h1 {
+                font-size: 22px;
+            }
+            h2 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="content">
+            <h1>DEXO PLAYER</h1>
+            <div class="subtitle">Maxfiylik Siyosati (Privacy Policy)</div>
+
+            <p>Ushbu maxfiylik siyosati <strong>DEXO PLAYER</strong> mobil ilovasiga taalluqli bo'lib, foydalanuvchilarning maxfiyligini himoya qilishga qaratilgan.</p>
+
+            <h2>1. Shaxsiy ma'lumotlar</h2>
+            <p>Ilova sizning shaxsiy ma'lumotlaringizni (ism, familiya, telefon raqami, elektron pochta manzili) to'plamaydi, saqlamaydi va uchinchi shaxslarga sotmaydi. Ilovadan foydalanish uchun ro'yxatdan o'tish talab qilinmaydi.</p>
+
+            <h2>2. Ruxsatnomalar</h2>
+            <p>Ilovaning to'liq ishlashi uchun qurilmangizdan quyidagi ruxsatnomalar so'raladi:</p>
+            <ul>
+                <li><strong>Xotirani o'qish:</strong> Qurilmangizdagi musiqa fayllarini topish va ijro etish uchun.</li>
+                <li><strong>Xotiraga yozish:</strong> "Videoni tayyorlash" funksiyasidan foydalanganda videolarni telefoningiz xotirasiga saqlash uchun.</li>
+            </ul>
+            <p>Barcha media fayllaringiz faqat o'z qurilmangizda qoladi va hech qanday serverga yuklanmaydi.</p>
+
+            <h2>3. Reklamalar va Uchinchi tomon</h2>
+            <p>Ilova ichida bepul funksiyalarni vaqtincha ochish (masalan, ovoz effektlari yoki vizualayzer) uchun reklamalar ko'rsatiladi. Ushbu reklama xizmatlari o'zlarining maxfiylik qoidalariga muvofiq ishlaydi.</p>
+
+            <h2>4. Bog'lanish</h2>
+            <p>Agar ushbu maxfiylik siyosati bo'yicha savollaringiz bo'lsa, biz bilan bog'lanishingiz mumkin:</p>
+            
+            <div class="contact-box">
+                📧 Elektron pochta: <a href="mailto:dexocommunication@gmail.com">dexocommunication@gmail.com</a>
+            </div>
+
+            <div class="footer">
+                &copy; 2026 DEXO PLAYER. Barcha huquqlar himoyalangan.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
